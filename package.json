@@ -1,0 +1,1 @@
+{"description":"ИИ-анализ фото и текста для приложения «От маленькой поломки — до дома мечты» через Google Gemini","engines":{"node":">=18"},"main":"server.js","name":"remont-ai-server","scripts":{"start":"node server.js"},"version":"1.0.0"}
